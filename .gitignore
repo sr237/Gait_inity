@@ -1,0 +1,60 @@
+
+# =========================
+# Python Virtual Environment
+# =========================
+venv/
+.venv/
+env/
+
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Dataset & Database
+# =========================
+HumanGaitDataBase/
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Model Checkpoints
+# =========================
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# =========================
+# Generated Results
+# =========================
+results/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDE & OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
