@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red)
 ![Dataset](https://img.shields.io/badge/Dataset-HuGaDB-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+
 
 **Learn what normal walking looks like. Detect deviations through reconstruction-based anomaly detection.**
 
